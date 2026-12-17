@@ -1,4 +1,4 @@
-# popizdunchik · Ночной экспресс
+# popizdunchik · Солнечный экспресс
 
 Авторский 3D-раннер на HTML5. [Играть](https://arcyuke.github.io/popizdunchik/).
 
